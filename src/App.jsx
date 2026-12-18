@@ -16,7 +16,7 @@ function App() {
       setMultiplier(
         +objects.reduce((max, obj) => (obj.multiplier > max ? obj.multiplier : max), 0) > 1
           ? +objects.reduce((max, obj) => (obj.multiplier > max ? obj.multiplier : max), 0)
-          : multiplier
+          : multiplier,
       );
     }
     setRows(
@@ -34,7 +34,7 @@ function App() {
             remove={removeRow}
           />
         );
-      })
+      }),
     );
   }, [data]);
 
@@ -55,7 +55,7 @@ function App() {
           {
             keyV: highestKey + 1,
           },
-        ])
+        ]),
       );
     });
   };
@@ -79,8 +79,8 @@ function App() {
                         return (obj.keyV > max ? obj.keyV : max) + 1;
                       }, 0),
                     },
-                  ])
-                )
+                  ]),
+                ),
               );
             });
           } else {
@@ -141,10 +141,10 @@ function App() {
                 <th className={`${hiddenMode ? "w-2/4" : ""}`}>Model</th>
                 <th className={hiddenMode ? "hidden" : ""}>Cena netto</th>
                 <th className={hiddenMode ? "hidden" : ""}>Ilość</th>
-                <th className={hiddenMode ? "hidden" : ""}>Cena brutto</th>
-                <th>{hiddenMode ? "Cena brutto" : "Cena brutto z narzutem"}</th>
+                <th className={hiddenMode ? "hidden" : ""}>Wartość brutto</th>
+                <th>{hiddenMode ? "Cena brutto" : "Wartość z narzutem"}</th>
                 <th className={hiddenMode ? "hidden" : ""}>Link</th>
-                <th className={hiddenMode ? "hidden" : ""}>Osobisty narzut</th>
+                <th className={hiddenMode ? "hidden" : ""}>Narzut jednostkowy</th>
                 <th className={hiddenMode ? "hidden" : ""}></th>
               </tr>
             </thead>
